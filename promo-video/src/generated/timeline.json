@@ -1,0 +1,220 @@
+{
+  "title": "CV10 VR Player 开源介绍",
+  "fps": 30,
+  "totalDurationInFrames": 1896,
+  "durationSec": 63.19,
+  "scenes": [
+    {
+      "id": "hook",
+      "chapterNum": "",
+      "chapterTitle": "",
+      "camera": {
+        "x": 960,
+        "y": 560,
+        "zoom": 1.08
+      },
+      "startFrame": 0,
+      "endFrame": 440,
+      "durationInFrames": 440,
+      "lines": [
+        {
+          "text": "华为 VR 眼镜接电脑看片，",
+          "startFrame": 0,
+          "endFrame": 95
+        },
+        {
+          "text": "为什么总差那么一口气？",
+          "startFrame": 100,
+          "endFrame": 172
+        },
+        {
+          "text": "没有定位手柄、3D 格式总要手调，",
+          "startFrame": 177,
+          "endFrame": 297
+        },
+        {
+          "text": "今天给你看一个开源解法：CV10 VR Player。",
+          "startFrame": 302,
+          "endFrame": 427
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "chapterNum": "一",
+      "chapterTitle": "架构：零手柄直连",
+      "camera": {
+        "x": 960,
+        "y": 560,
+        "zoom": 1.0
+      },
+      "startFrame": 440,
+      "endFrame": 948,
+      "durationInFrames": 508,
+      "lines": [
+        {
+          "text": "它直接走 NOLO HOME 加 SteamVR 的 OpenXR 链路，",
+          "startFrame": 440,
+          "endFrame": 565
+        },
+        {
+          "text": "不需要任何 VR 定位手柄。",
+          "startFrame": 570,
+          "endFrame": 654
+        },
+        {
+          "text": "鼠标在头显里自带白色光标，滚轮就能快进快退，",
+          "startFrame": 659,
+          "endFrame": 806
+        },
+        {
+          "text": "普通游戏手柄和键盘也能一键归中视角。",
+          "startFrame": 810,
+          "endFrame": 935
+        }
+      ]
+    },
+    {
+      "id": "library_3d",
+      "chapterNum": "二",
+      "chapterTitle": "核心：宽屏库与智能 3D",
+      "camera": {
+        "x": 2780,
+        "y": 600,
+        "zoom": 1.02
+      },
+      "startFrame": 948,
+      "endFrame": 1432,
+      "durationInFrames": 484,
+      "lines": [
+        {
+          "text": "打开就是四列宽屏视频库，",
+          "startFrame": 948,
+          "endFrame": 1030
+        },
+        {
+          "text": "封面本地自动生成，支持断点继续观看。",
+          "startFrame": 1035,
+          "endFrame": 1162
+        },
+        {
+          "text": "一百八十度、三百六十度和左右上下 3D 自动识别，",
+          "startFrame": 1167,
+          "endFrame": 1326
+        },
+        {
+          "text": "双眼颠倒也能一键交换。",
+          "startFrame": 1331,
+          "endFrame": 1420
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "chapterNum": "三",
+      "chapterTitle": "开源：轻量开箱即用",
+      "camera": {
+        "x": 1920,
+        "y": 1540,
+        "zoom": 0.96
+      },
+      "startFrame": 1432,
+      "endFrame": 1896,
+      "durationInFrames": 464,
+      "lines": [
+        {
+          "text": "基于 Godot 四和 FFmpeg 打造，MIT 协议开源，",
+          "startFrame": 1432,
+          "endFrame": 1587
+        },
+        {
+          "text": "安装包只有六十六兆，拖进视频直接开播。",
+          "startFrame": 1592,
+          "endFrame": 1714
+        },
+        {
+          "text": "这就是专为华为眼镜打磨的本地播放器，欢迎一键三连！",
+          "startFrame": 1719,
+          "endFrame": 1876
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "text": "华为 VR 眼镜接电脑看片，",
+      "startFrame": 0,
+      "endFrame": 95
+    },
+    {
+      "text": "为什么总差那么一口气？",
+      "startFrame": 100,
+      "endFrame": 172
+    },
+    {
+      "text": "没有定位手柄、3D 格式总要手调，",
+      "startFrame": 177,
+      "endFrame": 297
+    },
+    {
+      "text": "今天给你看一个开源解法：CV10 VR Player。",
+      "startFrame": 302,
+      "endFrame": 427
+    },
+    {
+      "text": "它直接走 NOLO HOME 加 SteamVR 的 OpenXR 链路，",
+      "startFrame": 440,
+      "endFrame": 565
+    },
+    {
+      "text": "不需要任何 VR 定位手柄。",
+      "startFrame": 570,
+      "endFrame": 654
+    },
+    {
+      "text": "鼠标在头显里自带白色光标，滚轮就能快进快退，",
+      "startFrame": 659,
+      "endFrame": 806
+    },
+    {
+      "text": "普通游戏手柄和键盘也能一键归中视角。",
+      "startFrame": 810,
+      "endFrame": 935
+    },
+    {
+      "text": "打开就是四列宽屏视频库，",
+      "startFrame": 948,
+      "endFrame": 1030
+    },
+    {
+      "text": "封面本地自动生成，支持断点继续观看。",
+      "startFrame": 1035,
+      "endFrame": 1162
+    },
+    {
+      "text": "一百八十度、三百六十度和左右上下 3D 自动识别，",
+      "startFrame": 1167,
+      "endFrame": 1326
+    },
+    {
+      "text": "双眼颠倒也能一键交换。",
+      "startFrame": 1331,
+      "endFrame": 1420
+    },
+    {
+      "text": "基于 Godot 四和 FFmpeg 打造，MIT 协议开源，",
+      "startFrame": 1432,
+      "endFrame": 1587
+    },
+    {
+      "text": "安装包只有六十六兆，拖进视频直接开播。",
+      "startFrame": 1592,
+      "endFrame": 1714
+    },
+    {
+      "text": "这就是专为华为眼镜打磨的本地播放器，欢迎一键三连！",
+      "startFrame": 1719,
+      "endFrame": 1876
+    }
+  ]
+}

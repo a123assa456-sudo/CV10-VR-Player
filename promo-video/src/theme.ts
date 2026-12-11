@@ -1,0 +1,22 @@
+export const THEME = {
+  paperBg: '#F5F0E6',
+  paperCard: '#FCF9F2',
+  paperGrid: '#E4DCCB',
+  paperBorder: '#D2C7B2',
+  ink: '#1E242B',
+  inkMuted: '#5C6672',
+  slateDark: '#232C36',
+  slateMid: '#313E4C',
+  gold: '#D99B26',
+  goldSoft: '#F6E8C6',
+  coral: '#D94E41',
+  coralSoft: '#FADBD8',
+  teal: '#2A7B76',
+  tealSoft: '#D7EDE9',
+  subtitleYellow: '#FFE14D',
+  darkBg: '#12161C',
+  darkPanel: '#1C232D',
+  fontFamily:
+    '"Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif',
+  monoFamily: '"Cascadia Mono", "Consolas", "Courier New", monospace',
+} as const;

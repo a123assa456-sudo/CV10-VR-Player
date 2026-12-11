@@ -1,0 +1,10 @@
+[gd_resource type="OpenXRActionMap" load_steps=2 format=3]
+
+[sub_resource type="OpenXRActionSet" id="OpenXRActionSet_headset"]
+resource_name = "headset"
+localized_name = "Headset"
+actions = []
+
+[resource]
+action_sets = [SubResource("OpenXRActionSet_headset")]
+interaction_profiles = []

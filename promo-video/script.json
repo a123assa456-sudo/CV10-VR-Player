@@ -1,0 +1,58 @@
+{
+  "title": "CV10 VR Player 开源介绍",
+  "fps": 30,
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+8%",
+  "gapBetweenLinesSec": 0.16,
+  "gapBetweenScenesSec": 0.42,
+  "trailingPadSec": 0.6,
+  "scenes": [
+    {
+      "id": "hook",
+      "chapterNum": "",
+      "chapterTitle": "",
+      "camera": { "x": 960, "y": 560, "zoom": 1.08 },
+      "lines": [
+        "华为 VR 眼镜接电脑看片，",
+        "为什么总差那么一口气？",
+        "没有定位手柄、3D 格式总要手调，",
+        "今天给你看一个开源解法：CV10 VR Player。"
+      ]
+    },
+    {
+      "id": "architecture",
+      "chapterNum": "一",
+      "chapterTitle": "架构：零手柄直连",
+      "camera": { "x": 960, "y": 560, "zoom": 1.0 },
+      "lines": [
+        "它直接走 NOLO HOME 加 SteamVR 的 OpenXR 链路，",
+        "不需要任何 VR 定位手柄。",
+        "鼠标在头显里自带白色光标，滚轮就能快进快退，",
+        "普通游戏手柄和键盘也能一键归中视角。"
+      ]
+    },
+    {
+      "id": "library_3d",
+      "chapterNum": "二",
+      "chapterTitle": "核心：宽屏库与智能 3D",
+      "camera": { "x": 2780, "y": 600, "zoom": 1.02 },
+      "lines": [
+        "打开就是四列宽屏视频库，",
+        "封面本地自动生成，支持断点继续观看。",
+        "一百八十度、三百六十度和左右上下 3D 自动识别，",
+        "双眼颠倒也能一键交换。"
+      ]
+    },
+    {
+      "id": "outro",
+      "chapterNum": "三",
+      "chapterTitle": "开源：轻量开箱即用",
+      "camera": { "x": 1920, "y": 1540, "zoom": 0.96 },
+      "lines": [
+        "基于 Godot 四和 FFmpeg 打造，MIT 协议开源，",
+        "安装包只有六十六兆，拖进视频直接开播。",
+        "这就是专为华为眼镜打磨的本地播放器，欢迎一键三连！"
+      ]
+    }
+  ]
+}

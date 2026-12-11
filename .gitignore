@@ -1,0 +1,20 @@
+.import/
+.godot/
+export.cfg
+export_presets.cfg
+
+bin/
+addons/*
+portable/
+dist/
+installer/tools/
+
+# Promo video build/runtime artifacts
+promo-video/node_modules/
+promo-video/.venv/
+promo-video/tmp_audio/
+promo-video/out/
+
+# OS junk
+.DS_Store
+Thumbs.db
